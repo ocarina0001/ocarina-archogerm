@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <packageId>ocarina.archogerm</packageId>
+    <name>Archogerm</name>
+    <author>ocarina</author>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <description>Adds a new archotech device that lets you implant an entire xenotype from one pawn into another pawn, similar to a sanguophage injecting its genes.</description>
+</ModMetaData>
