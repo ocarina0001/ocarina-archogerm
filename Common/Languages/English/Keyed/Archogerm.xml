@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <OCARINA_ExtractXenotype>Extract xenotype</OCARINA_ExtractXenotype>
+    <OCARINA_ExtractXenotypeDesc>Extract the entire xenotype from a pawn and store it in this archogerm. The donor will need time to regrow their genes.</OCARINA_ExtractXenotypeDesc>
+    <OCARINA_ImplantXenotype>Implant xenotype</OCARINA_ImplantXenotype>
+    <OCARINA_ImplantXenotypeDesc>Implant the stored xenotype into a pawn, overwriting their current xenotype.</OCARINA_ImplantXenotypeDesc>
+    <OCARINA_ArchogermStoredXenotype>Stored xenotype: {0}</OCARINA_ArchogermStoredXenotype>
+    <OCARINA_None>None</OCARINA_None>
+    <OCARINA_ExtractAgainWarning>{0} has not yet regrown their genes. Extracting again will cause death. Continue?</OCARINA_ExtractAgainWarning>
+    <OCARINA_CannotImplantResisting>Cannot implant into a resisting pawn.</OCARINA_CannotImplantResisting>
+</LanguageData>

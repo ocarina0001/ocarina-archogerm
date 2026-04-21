@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+    <JobDef>
+        <defName>OCARINA_ArchogermExtract</defName>
+        <driverClass>Archogerm.JobDriver_ArchogermExtract</driverClass>
+        <reportString>extracting xenotype.</reportString>
+    </JobDef>
+
+    <JobDef>
+        <defName>OCARINA_ArchogermImplant</defName>
+        <driverClass>Archogerm.JobDriver_ArchogermImplant</driverClass>
+        <reportString>implanting xenotype.</reportString>
+    </JobDef>
+
+</Defs>

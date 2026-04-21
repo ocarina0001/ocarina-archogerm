@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+    <ThingDef ParentName="ResourceBase">
+        <defName>OCARINA_Archogerm</defName>
+        <label>archogerm</label>
+        <thingClass>ThingWithComps</thingClass>
+        <description>A small piece of archotechnology, the archogerm is capable of extracting one's entire xenotype and storing it for later injection. During extraction, the person's xenotype remains intact, allowing one person to redistribute their entire xenotype with relative ease. This process does require the person's genes to regrow, and if an extraction happens before the genes regrow, they will die. The receiver of the archogerm will also be put into a temporary coma as their body adjusts.</description>
+        <graphicData>
+            <texPath>Things/Item/Special/Archogerm</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <resourceReadoutPriority>Middle</resourceReadoutPriority>
+        <stackLimit>1</stackLimit>
+        <useHitPoints>true</useHitPoints>
+        <statBases>
+            <MarketValue>2000</MarketValue>
+            <MaxHitPoints>100</MaxHitPoints>
+            <Mass>1.0</Mass>
+            <Flammability>0.2</Flammability>
+        </statBases>
+        <thingCategories>
+            <li>ItemsMisc</li>
+        </thingCategories>
+        <tradeability>Sellable</tradeability>
+        <techLevel>Ultra</techLevel>
+        <tradeTags>
+            <li>ExoticMisc</li>
+        </tradeTags>
+        <comps>
+            <li Class="Archogerm.CompProperties_Archogerm">
+                <extractionHediff>XenogermReplicating</extractionHediff>
+                <implantationHediff>XenogerminationComa</implantationHediff>
+            </li>
+        </comps>
+        <thingSetMakerTags>
+            <li>RewardStandardCore</li>
+        </thingSetMakerTags>
+    </ThingDef>
+
+</Defs>
